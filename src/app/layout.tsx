@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bucketus — Plan your dream trips",
+  title: "Bucketus — Plan your dream events",
   description:
-    "Plan trips, invite friends, and manage expenses together with Bucketus.",
+    "Add events, invite friends, and manage expenses and balances together with Bucketus.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -6,11 +6,11 @@ export default function Hero() {
     <section className="mx-auto grid max-w-6xl items-center gap-8 px-6 pt-16 pb-8 sm:pt-24 lg:grid-cols-2">
       <div className="text-center">
         <h1 className="text-4xl font-semibold tracking-tight text-balance text-white sm:text-5xl">
-          It&apos;s time to act upon your dream trips!
+          It&apos;s time to act upon your dream events!
         </h1>
         <p className="mx-auto mt-5 max-w-md text-lg text-zinc-400">
-          Plan it, invite your crew, split the bill, and go — Bucketus keeps
-          every trip organized from daydream to departure.
+          Add it, invite your crew, split the bill — Bucketus keeps every
+          event organized from wishlist to memory.
         </p>
         <div className="mt-8 flex flex-col items-center gap-3" id="download">
           <AppStoreBadge />

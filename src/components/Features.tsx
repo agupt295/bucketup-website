@@ -1,29 +1,28 @@
-import { Compass, PartyPopper, Users, Wallet } from "lucide-react";
+import { Scale, Sparkles, Users, Wallet } from "lucide-react";
 
 const features = [
   {
-    icon: Compass,
-    title: "Plan & record your dream trips",
+    icon: Sparkles,
+    title: "Add your dream events",
     description:
-      "Turn someday-ideas into real plans. Keep every activity, place, and detail in one trip.",
+      "Keep a wishlist of everything you want to do — concerts, dinners, trips, anything.",
   },
   {
     icon: Users,
     title: "Invite friends",
     description:
-      "Bring your travel crew in. Everyone sees the same plan and stays in the loop.",
+      "Bring anyone in on an event. Everyone sees it and stays in the loop.",
   },
   {
     icon: Wallet,
-    title: "Manage expenses",
+    title: "Track expenses",
     description:
-      "Add expenses as you go and see who owes what — no spreadsheets, no awkward math.",
+      "Log what you spend on an event as you go — no spreadsheets, no awkward math.",
   },
   {
-    icon: PartyPopper,
-    title: "Have fun!",
-    description:
-      "Less logistics, more memories. Bucketus handles the details so you don't have to.",
+    icon: Scale,
+    title: "See balances",
+    description: "Know exactly who owes who, right in the app.",
   },
 ];
 
@@ -32,10 +31,10 @@ export default function Features() {
     <section id="features" className="mx-auto max-w-6xl px-6 pt-8 pb-20 sm:pb-28">
       <div className="mx-auto max-w-2xl text-center">
         <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-          Everything your trip needs
+          Everything your event needs
         </h2>
         <p className="mt-4 text-lg text-zinc-400">
-          From the first idea to the final split — Bucketus covers the whole trip.
+          From the first idea to the final split — Bucketus covers every event.
         </p>
       </div>
       <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
